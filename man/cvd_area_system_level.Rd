@@ -37,7 +37,7 @@ See the \href{https://bmchealthdocs.atlassian.net/wiki/spaces/CP/pages/317882369
 }
 
 \examples{
-\donttest{
+\dontrun{
 # List all system levels available for time period 4 (activity to March 2022)
 cvd_area_system_level(time_period_id = 4) |>
   dplyr::select(SystemLevelID, SystemLevelName)
